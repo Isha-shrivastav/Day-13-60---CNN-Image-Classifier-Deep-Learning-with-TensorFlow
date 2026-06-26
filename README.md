@@ -1,0 +1,2 @@
+# Day-13-60---CNN-Image-Classifier-Deep-Learning-with-TensorFlow
+🚀 Day 13 of #60DaysOfAI Challenge  Built an end-to-end CNN Image Classifier using TensorFlow  to identify handwritten digits on the MNIST dataset.  🔧 Tech Stack: Python, TensorFlow,  NumPy, Matplotlib 🎯 Key Learning:  - Implementing Convolutional layers, Max Pooling &amp; Dense layers - Data preprocessing &amp; normalization techniques   
